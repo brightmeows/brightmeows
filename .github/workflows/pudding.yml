@@ -25,7 +25,7 @@ jobs:
       - name: 安装固定版本的 Pudding Express
         run: python -m pip install "git+https://github.com/KoishiID/pudding-express@6c6046963b4518e757dcdb59212fbd3f5607ffc1"
       - name: 渲染公开贡献日历
-        run: python -m pudding_express --user brightmeows --theme strawberry --mode auto --output output
+        run: python -m pudding_express --user brightmeows --theme twilight --mode auto --output output
       - name: 上传生成图片
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
