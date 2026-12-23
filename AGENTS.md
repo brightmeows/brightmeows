@@ -8,7 +8,7 @@ README.md 正文为手写，更新目录直接编辑。目录只收录原创且�
 
 目录仓库的技术栈与版本用 shields.io 徽章，统一 twilight 配色（`labelColor=251a3c`、`color=d499fe`）：技术栈用带语言 logo 的静态 badge；有版本的项目在仓库名后挂版本徽章，取 crates.io、GitHub Release 或 GitHub Tag 动态端点，只有 tag 的用 tag 徽章，GitHub Release 发布顺序异常的项目加 `sort=semver`（如 `bms-table-fetch`）。GitHub 侧没有版本而 Codeberg 侧有版本时也要记录；Codeberg 目前只有镜像 tag，shields 的 gitea 徽章取不到，改用 dynamic/json 查其 tags API。
 
-无版本或版本小于 0.1 的仓库归入顶层“开发中”一节，与“已归档”并列；已归档仓库留在原节，有版本同样标记。`pi-meow-extensions` 的 npm 包在“npm 包”小节平铺，每包一枚带包名标签的 npm 版本徽章。
+目录按领域分节：BMS 核心库与工具、BMS 数据与社区、Agent 技能与扩展、站点与独立库、环境配置；技能集仓库（`skills/<name>/SKILL.md`）统一归 Agent 技能与扩展，不按题材分散。无版本或版本小于 0.1 的软件项目归入顶层“开发中”一节并按领域分小节；已归档仓库留在“已归档”，有版本同样标记；`dotfiles`、`nvim-config`、`brightmeows.github.io` 这类非软件仓库不按版本规则迁移，留在环境配置或站点与独立库。`pi-meow-extensions` 的 npm 包在“npm 包”小节平铺，每包一枚带包名标签的 npm 版本徽章。
 
 顶部视觉区依次为布丁日历、统计与常用语言并排、成就奖杯，三行同宽，三张卡片同高。统计卡和常用语言卡用 `twilight` 色板（`bg_color=251a3c` 等），奖杯用 `aura` 主题和四枚奖杯；奖杯卡依赖上游 README 列表里的公益镜像 `trophy.ryglcloud.net`，官方主站已停用。
 
