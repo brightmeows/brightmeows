@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/brightmeows/brightmeows/pudding/pudding.png">
+  <img width="100%" src="https://raw.githubusercontent.com/brightmeows/brightmeows/pudding/pudding.gif" alt="GitHub 贡献日历：布丁特快">
+</picture>
+
 ## 🎵 BMS 核心库与工具
 
 | 仓库 | 语言 | 说明 |
