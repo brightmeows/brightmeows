@@ -4,12 +4,12 @@
 </picture>
 
 <p align="center">
-  <img width="467" src="https://github-readme-stats.vercel.app/api?username=brightmeows&show_icons=true&locale=cn&bg_color=251a3c&title_color=d499fe&text_color=edd9ff&icon_color=ffb499&hide_border=true" alt="GitHub 统计">
-  <img width="308" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brightmeows&locale=cn&layout=compact&langs_count=8&bg_color=251a3c&title_color=d499fe&text_color=edd9ff&hide_border=true" alt="常用语言">
+  <img width="498" src="https://github-readme-stats.vercel.app/api?username=brightmeows&show_icons=true&locale=cn&bg_color=251a3c&title_color=d499fe&text_color=edd9ff&icon_color=ffb499&hide_border=true" alt="GitHub 统计">
+  <img width="328" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brightmeows&locale=cn&layout=compact&langs_count=8&bg_color=251a3c&title_color=d499fe&text_color=edd9ff&hide_border=true" alt="常用语言">
 </p>
 
 <p align="center">
-  <img width="780" src="https://trophy.ryglcloud.net/?username=brightmeows&no-frame=true&theme=aura&column=4&row=1&title=MultiLanguage,Commits,PullRequest,Repositories" alt="GitHub 成就奖杯">
+  <img width="830" src="https://trophy.ryglcloud.net/?username=brightmeows&no-frame=true&theme=aura&column=4&row=1&title=MultiLanguage,Commits,PullRequest,Repositories" alt="GitHub 成就奖杯">
 </p>
 
 ## BMS 核心库与工具
