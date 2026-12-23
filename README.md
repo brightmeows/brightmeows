@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img width="488" src="https://trophy.ryglcloud.net/?username=brightmeows&no-frame=true&theme=aura&column=5&row=2" alt="GitHub 成就奖杯">
+  <img width="780" src="https://trophy.ryglcloud.net/?username=brightmeows&no-frame=true&theme=aura&column=4&row=1&title=MultiLanguage,Commits,PullRequest,Repositories" alt="GitHub 成就奖杯">
 </p>
 
 ## BMS 核心库与工具
