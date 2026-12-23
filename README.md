@@ -3,6 +3,17 @@
   <img width="100%" src="https://raw.githubusercontent.com/brightmeows/brightmeows/pudding/pudding.gif" alt="GitHub 贡献日历：布丁特快">
 </picture>
 
+## 📈 统计
+
+<p align="center">
+  <img width="550" src="https://trophy.ryglcloud.net/?username=brightmeows&no-frame=true&theme=radical&column=5&row=2" alt="GitHub 成就奖杯">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=brightmeows&show_icons=true&locale=cn&theme=radical" alt="GitHub 统计">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brightmeows&locale=cn&layout=compact&theme=radical" alt="常用语言">
+</p>
+
 ## 🎵 BMS 核心库与工具
 
 | 仓库 | 语言 | 说明 |
@@ -53,10 +64,3 @@
 | [bms-table-fetch](https://github.com/brightmeows/bms-table-fetch) | Rust | BMS 难度表爬取工具 |
 | [bms-lsp](https://github.com/brightmeows/bms-lsp) | Rust | BMS language server（stdio LSP） |
 | [agent-docs-skills](https://github.com/MiyakoMeow/agent-docs-skills) | JavaScript | 代理提示词编写技能集 |
-
-## 📈 统计
-
-![trophy](https://github-profile-trophy.vercel.app/?username=brightmeows&no-frame=true)
-
-![stats](https://github-readme-stats.vercel.app/api?username=brightmeows&show_icons=true&locale=cn)
-![top langs](https://github-readme-stats.vercel.app/top-langs/?username=brightmeows&locale=cn&layout=compact)
