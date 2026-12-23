@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=brightmeows&show_icons=true&locale=cn&theme=radical" alt="GitHub 统计">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brightmeows&locale=cn&layout=compact&theme=radical" alt="常用语言">
+  <img src="https://github-readme-stats.vercel.app/api?username=brightmeows&show_icons=true&locale=cn&theme=radical&hide_border=true" alt="GitHub 统计">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brightmeows&locale=cn&layout=compact&theme=radical&hide_border=true" alt="常用语言">
 </p>
 
 ## 🎵 BMS 核心库与工具
