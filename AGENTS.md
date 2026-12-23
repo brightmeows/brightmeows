@@ -6,6 +6,8 @@
 
 README.md 正文为手写，更新目录直接编辑。目录只收录原创且公开的仓库：私有仓库访客不可见，fork 非本人作品。正文用简体中文，章节标题不用 emoji。
 
+目录仓库的技术栈与版本用 shields.io 徽章，统一 twilight 配色（`labelColor=251a3c`、`color=d499fe`）：技术栈用带语言 logo 的静态 badge，版本徽章挂在仓库名后并取 crates.io 或 GitHub Release 动态端点，无统一版本的项目不挂版本徽章。
+
 顶部视觉区依次为布丁日历、统计与常用语言并排、成就奖杯，三行同宽，三张卡片同高。统计卡和常用语言卡用 `twilight` 色板（`bg_color=251a3c` 等），奖杯用 `aura` 主题和四枚奖杯；奖杯卡依赖上游 README 列表里的公益镜像 `trophy.ryglcloud.net`，官方主站已停用。
 
 布丁日历由 `.github/workflows/pudding.yml` 维护，每天 03:27 UTC 渲染并保留手动触发，上游固定 commit，主题为 `twilight`，只把 `pudding.gif` 和 `pudding.png` 推到 `pudding` 分支，README 引用该分支的 raw 地址。改主题、上游版本或布局时改工作流后手动触发 `gh workflow run pudding.yml`，并确认运行成功；`pudding` 分支只由工作流写入。公开仓库 60 天无仓库活动时 GitHub 可能停用 schedule，此时执行 `gh workflow enable pudding.yml` 恢复，手动触发也能补图。
